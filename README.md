@@ -24,6 +24,8 @@ Platform and security engineer with 15+ years building secure, code-driven infra
 
 - 🔷 **[Kate's Kitchen](https://github.com/iancaseydouglas/kates-kitchen)** *Kubernetes clusters a la carte: a radically simple Terraform UI for orchestrating even the most complex cluster configurations, with fleet-scale GitOps bootstrap.*
 
+- 🔷 **[korb](https://github.com/iancaseydouglas/korb)** *Kubernetes diagnostics as data: a read-only CLI that explains why a cluster is failing, with evidence and a fix, the same way on EKS, AKS, GKE, and bare metal. Rules and probes live in layered JSON Lines with CEL logic, so teams extend the knowledge base without touching the engine; proof of concept in progress against broken-on-purpose kind clusters.*
+
 - 🔷 **[tfv](https://github.com/iancaseydouglas/tfvars-tools)** *Go-based CLI for streamlining Terraform IaC via hierarchical inheritance; designed for both interactive local development and automated CI/CD pipelines.*
 
 - 🔷 **[Cluster Security Audit](https://github.com/iancaseydouglas/cluster-security-audit)** *Automated framework for K8s posture assessment and production hardening of petabyte-scale genomics data flows; enforces CIS Benchmarks and Pod Security Standards for Day Zero compliance.*
@@ -33,6 +35,8 @@ Platform and security engineer with 15+ years building secure, code-driven infra
 - 🔷 **[Modernizing Identity Perimeters](files/new_directions_in_AD.pdf)** *A reference architecture for zero-trust identity fabrics via peer-to-peer IPv6 IPsec mesh. Developed for Stanford IT's Core Infrastructure cloud initiative to deliver encrypted Domain Services across thousands of VPCs with overlapping CIDR blocks; domain controllers stay invisible until IPsec is established.*
 
 - 🔷 **[Cloud-Native Identity Orchestration](https://github.com/iancaseydouglas/k8s-ldap)** *Partnered with Stanford IAM and Cloud teams to transition hierarchical LDAP services to K8s on EC2; implemented the stateful replication logic, automated DB restoration, and CI/CD pipelines.*
+
+- 🔷 **[.bash_functions](https://github.com/iancaseydouglas/.bash_functions)** *Daily-driver shell toolkit of 28 Bash functions, each usable sourced or as a standalone script: AWS and Azure IAM role diffs, preview-first role copies, and privileged-access audits; secrets-to-env conversion; SSH-key-based age encryption; and multi-repo Git reporting, with a self-generating README.*
 
 ### 📊 Data / AI Engineering
 
