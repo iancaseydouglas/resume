@@ -66,10 +66,11 @@ Platform and security engineer with 15+ years building secure, code-driven infra
 
 **Software & Data**: Go, Python (Boto3, Pandas), Bash, PowerShell, SQL; PostgreSQL, RDS, Redis, Kafka; Prometheus, Grafana, Fluentd, Elasticsearch, Splunk; Claude Code
 
-## 📁 Resume
+## 📁 Resume / Portfolio
 
-- 📄 **PDF:** [Ian-Douglas-Resume.pdf](files/Ian-Douglas-Resume.pdf)
-- 📝 **Markdown:** [Ian-Douglas-Resume.md](files/Ian-Douglas-Resume.md)
+- 📄 **Resume:** [Ian-Douglas-Resume.pdf](files/Ian-Douglas-Resume.pdf)
+- 📝 **Portfolio:** [Ian-Douglas-Portfolio.pdf](files/Ian-Douglas-Portfolio.pdf)
+- 📄 **Resume & Portfolio:** [Ian-Douglas-Resume-and-Portfolio.pdf](files/Ian-Douglas-Resume-and-Portfolio.pdf)
 
 ---
 
