@@ -24,6 +24,8 @@ Platform and security engineer with 15+ years building secure, code-driven infra
 
 - 🔷 **[Kate's Kitchen](https://github.com/iancaseydouglas/kates-kitchen)** *Kubernetes clusters a la carte: a radically simple Terraform UI for orchestrating even the most complex cluster configurations, with fleet-scale GitOps bootstrap.*
 
+- 🔷 **[klu](https://github.com/iancaseydouglas/klu)** *Multi-cluster Kubernetes control platform that runs anywhere: a kind management cluster runs Cluster API and Flux, so the same control cluster builds fleets locally or on bare metal, AWS, AKS, and GKE just by switching providers. One command wires up GitOps from OCI artifacts in a local registry (no GitHub or internet needed), Cilium ClusterMesh with global services, BGP peering, and an auto-unsealed Vault Raft cluster as the fleet's root of trust for PKI and secrets, with a VictoriaMetrics/Grafana hub collecting metrics and Hubble flows over Vault-issued TLS. Describe the fleet in config and klu builds it.*
+
 - 🔷 **[korb](https://github.com/iancaseydouglas/korb)** *Kubernetes diagnostics as data: a read-only CLI that explains why a cluster is failing, with evidence and a fix, the same way on EKS, AKS, GKE, and bare metal. Rules and probes live in layered JSON Lines with CEL logic, so teams extend the knowledge base without touching the engine; proof of concept in progress against broken-on-purpose kind clusters.*
 
 - 🔷 **[tfv](https://github.com/iancaseydouglas/tfvars-tools)** *Go-based CLI for streamlining Terraform IaC via hierarchical inheritance; designed for both interactive local development and automated CI/CD pipelines.*
