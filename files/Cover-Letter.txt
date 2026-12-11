@@ -13,6 +13,8 @@ Identity and security run through my work. At Stanford I modernized OpenLDAP on 
 
 Most recently at The Motley Fool, I wrote a Helm chart that migrated 100+ routes (including blue/green deployment routes) across 5 environments from Ingress to Gateway API. I also built agentic-AI Python tooling that migrated 200+ repos from Jenkins to GitHub Actions, and moved our secrets from AWS Secrets Manager to dotenvx.
 
+On my own time I'm building two Kubernetes projects. klu is a multi-cluster control platform: a kind management cluster runs Cluster API and Flux, so the same control cluster builds fleets locally or on bare metal, AWS, AKS, and GKE, with Cilium ClusterMesh and an auto-unsealed Vault Raft cluster as the fleet's root of trust for PKI and secrets. korb, a proof of concept in progress, is a read-only CLI that explains why a cluster is failing, with evidence and a fix; its rules and probes live in layered JSON Lines with CEL logic, so teams extend it without touching the engine.
+
 I'd welcome a conversation about how I can contribute to your team. My resume and work samples are at https://github.com/iancaseydouglas/resume
 
 Sincerely,

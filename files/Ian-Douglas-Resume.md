@@ -10,15 +10,15 @@ Platform and security engineer with 15+ years building secure, code-defined infr
 
 ## Technical Proficiencies
 
-**Platforms & Cloud**: Kubernetes (EKS, AKS, GKE, self-managed), Docker; AWS (Organizations, EC2, VPC, IAM, KMS, Secrets Manager, Lambda); Azure (AKS, VNet); GCP (GKE, VPC)
+**Platforms & Cloud**: Kubernetes (EKS, AKS, GKE, self-managed control plane & etcd), Cluster API, Helm, Docker, custom operators & CRDs; AWS (Organizations, EC2, VPC, IAM, KMS, Secrets Manager, Lambda); Azure (AKS, VNet, Entra ID); GCP (GKE, VPC)
 
-**Identity & Security**: HashiCorp Vault (PKI), OpenLDAP, Kerberos, SAML, OIDC, Active Directory, Cloud IAM & KMS, SOPS, Policy-as-Code (OPA), NIST SP 800-207 Zero Trust
+**Identity & Security**: HashiCorp Vault (PKI), OpenLDAP, Kerberos v5, SAML/Shibboleth, OIDC, Active Directory, Cloud IAM & KMS, SOPS, Policy-as-Code (OPA), NIST SP 800-207 Zero Trust
 
-**IaC & Delivery**: Terraform at scale, Ansible, Puppet, GitOps, GitHub Actions, GitLab Pipelines, Jenkins
+**IaC & Delivery**: Terraform at scale (composable module design), GitOps (Flux CD), Ansible, Puppet, GitHub Actions, GitLab Pipelines, Jenkins
 
-**Networking**: IPv6, certificate-based IPsec, BGP, VPC/VNet (Mesh, peering, VPN, Transit Gateway), DNS, Cilium, Istio
+**Networking**: IPv6, certificate-authenticated IPsec (IKEv2, transport mode, NAT-T), BGP, Cilium (ClusterMesh), Istio, Gateway API, VPC/VNet (peering, VPN, Transit Gateway), DNS
 
-**Software, Data, & AI**: Python, Go, Bash, PowerShell, SQL; PostgreSQL, RDS, Redis, Kafka; Prometheus, Grafana, Fluentd, Elasticsearch, Splunk; Agentic AI / LLM Tooling (Claude, Gemini, Codex)
+**Software, Data & AI**: Python, Go, Bash, PowerShell, SQL; PostgreSQL, RDS, Redis, Kafka; Prometheus, Grafana, Fluentd, Elasticsearch, Splunk; agentic AI and LLM tooling (Claude Code, Gemini, Codex)
 
 ## Professional Experience
 
@@ -62,7 +62,7 @@ Platform and security engineer with 15+ years building secure, code-defined infr
 *Senior Cloud Platforms Engineer | 09/2019 – 08/2021*
 
 - **Kubernetes Platform:** Operated and evolved Pearson's self-managed Kubernetes platform on AWS (own control plane, etcd, Vault PKI) for 400+ dev teams, with daily platform releases; wrote 30+ Terraform modules. The platform was load-tested to 8.5M concurrent users at 150–250 ms ([case study](https://github.com/iancaseydouglas/resume/blob/main/files/bitesize/transforming-the-worlds-largest-education-company-with-kubernetes.pdf)).
-- **Platform Release Pipeline:** Maintained and extended a 121-job GitHub Actions pipeline promoting 14 versioned components (full-stack Kubernetes control plane on EC2) through eight clusters to two production regions, gated by tests, automated ServiceNow change requests, and human in the loop
+- **Platform Release Pipeline:** Maintained and extended a 121-job GitHub Actions pipeline promoting 14 versioned components (full-stack Kubernetes control plane on EC2) through eight clusters to two production regions, gated by tests, automated ServiceNow change requests, and human in the loop.
 - **Centralized Logging:** Built a new log aggregation service as one of two engineers (Fluentd, Python, AWS Lambda, feeding Elasticsearch and Splunk).
 - **Reusable Platform & Operators:** Generalized Bitesize's code modules into a white-box platform offering, as part of a small team; co-developed Go-based operators and CRDs that provisioned most AWS services.
 

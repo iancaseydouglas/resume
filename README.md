@@ -12,7 +12,7 @@ Platform and security engineer with 15+ years building secure, code-driven infra
   - [📊 Data / AI Engineering](#-data--ai-engineering)
   - [🌲 Personal / Passion Projects](#-personal--passion-projects)
 - [⚙️ Technical Proficiencies](#️-technical-proficiencies)
-- [📁 Resume](#-resume)
+- [📁 Resume / Portfolio](#-resume--portfolio)
 
 ## 🛠️ Projects
 
@@ -56,15 +56,15 @@ Platform and security engineer with 15+ years building secure, code-driven infra
 
 ## ⚙️ Technical Proficiencies
 
-**Platforms & Cloud**: Kubernetes (EKS, AKS, GKE, self-managed control plane & etcd), Docker, Custom Operators; AWS (Organizations, EC2, VPC, IAM, KMS, Secrets Manager, Lambda); Azure (AKS, VNet, Entra ID); GCP (GKE)
+**Platforms & Cloud**: Kubernetes (EKS, AKS, GKE, self-managed control plane & etcd), Cluster API, Helm, Docker, custom operators & CRDs; AWS (Organizations, EC2, VPC, IAM, KMS, Secrets Manager, Lambda); Azure (AKS, VNet, Entra ID); GCP (GKE, VPC)
 
-**Identity & Security**: HashiCorp Vault (PKI), OpenLDAP, Kerberos v5, SAML/Shibboleth, Active Directory, AWS IAM & KMS, SOPS, Policy-as-Code (OPA), NIST SP 800-207 Zero Trust
+**Identity & Security**: HashiCorp Vault (PKI), OpenLDAP, Kerberos v5, SAML/Shibboleth, OIDC, Active Directory, Cloud IAM & KMS, SOPS, Policy-as-Code (OPA), NIST SP 800-207 Zero Trust
 
-**IaC & Delivery**: Terraform (composable module design), GitOps (Flux CD), GitHub Actions, GitLab Pipelines, Jenkins
+**IaC & Delivery**: Terraform at scale (composable module design), GitOps (Flux CD), Ansible, Puppet, GitHub Actions, GitLab Pipelines, Jenkins
 
-**Networking**: IPv6, certificate-authenticated IPsec (IKEv2, transport mode, NAT-T), BGP, VPC/VNet (peering, VPN, Transit Gateway), DNS
+**Networking**: IPv6, certificate-authenticated IPsec (IKEv2, transport mode, NAT-T), BGP, Cilium (ClusterMesh), Istio, Gateway API, VPC/VNet (peering, VPN, Transit Gateway), DNS
 
-**Software & Data**: Go, Python (Boto3, Pandas), Bash, PowerShell, SQL; PostgreSQL, RDS, Redis, Kafka; Prometheus, Grafana, Fluentd, Elasticsearch, Splunk; Claude Code
+**Software, Data & AI**: Python, Go, Bash, PowerShell, SQL; PostgreSQL, RDS, Redis, Kafka; Prometheus, Grafana, Fluentd, Elasticsearch, Splunk; agentic AI and LLM tooling (Claude Code, Gemini, Codex)
 
 ## 📁 Resume / Portfolio
 
